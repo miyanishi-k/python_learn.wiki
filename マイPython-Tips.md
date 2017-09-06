@@ -59,3 +59,8 @@ dir(pd.options.display)
 
 
 http://uyamazak.hatenablog.com/entry/2016/09/29/163534
+
+## pipで入れたパッケージの情報、場所とか確認する
+```Python
+pip show [パッケージ名]
+```
