@@ -64,3 +64,18 @@ http://uyamazak.hatenablog.com/entry/2016/09/29/163534
 ```Python
 pip show [パッケージ名]
 ```
+
+## 進捗を表示する
+tqdmというライブラリ
+```Python
+pip install tqdm
+```
+でインスコ
+イテレーターをtqdmで囲むだけ
+```Python
+def main():
+    for i in tqdm(range(100)):
+        time.sleep(0.02)
+```
+
+http://wonderwall.hatenablog.com/entry/2017/07/23/222856
