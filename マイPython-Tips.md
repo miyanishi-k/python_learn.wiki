@@ -79,3 +79,9 @@ def main():
 ```
 
 http://wonderwall.hatenablog.com/entry/2017/07/23/222856
+
+## Jupyterにkernel追加する
+Pythonの仮想環境の中で下のコマンドを実行
+```Python
+jupyter kernelspec install-self --user
+```
