@@ -85,3 +85,24 @@ Pythonの仮想環境の中で下のコマンドを実行
 ```Python
 jupyter kernelspec install-self --user
 ```
+
+## ProphetインストールしてimportするときのRuntimeError
+下のようなエラーが出た時
+```
+RuntimeError: Python is not installed as a framework. The Mac OS X backend will not be able to function correctly if Python is not installed as a framework. See
+the Python documentation for more information on installing Python as a framework on Mac OS X. Please either reinstall Python as a framework, or try one of the
+other backends. If you are using (Ana)Conda please install python.app and replace the use of 'python' with 'pythonw'. See 'Working with Matplotlib on OSX' in
+the Matplotlib FAQ for more information.
+```
+matplotlibrcのbackendを変更する。
+
+matplotlibrcの場所
+`python -c "import matplotlib;print(matplotlib.matplotlib_fname())"`
+
+の38行目の  
+`backend : macosx`  
+を  
+`backend : Tkagg`  
+に
+
+[参考](https://qiita.com/Kodaira_/items/1a3b801c7a5a41c9ce49)
