@@ -21,6 +21,10 @@ pd.set_option("display.max_colwidth", 120)
 ```Python
 pd.set_option("display.max_rows", 120)
 ```
+### カラム数の上限設定
+```Python
+pd.set_option("display.max_columns", 120)
+```
 ### 表示オプションの確認
 ```Python
 dir(pd.options.display)
